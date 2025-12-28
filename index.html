@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Accessible Design Co. - Creating beautiful, accessible digital experiences for everyone" />
+    <title>Accessible Design Co. | Inclusive Web Design & Accessibility Services</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="font-sans leading-relaxed text-gray-800 bg-gradient-to-br from-[#F7EEED] to-[#FFF5F3]">
+    <!-- Skip to main content link for keyboard users -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-yellow-400 focus:text-black focus:px-4 focus:py-2 focus:rounded focus:outline-none">
+      Skip to main content
+    </a>
+
+    <header
+      class="bg-gradient-to-r from-[#1a1a1a] to-[#2a2a2a] text-white py-6 px-6 lg:px-12 shadow-lg sticky top-0 z-40 backdrop-blur-sm bg-opacity-95"
+      role="banner"
+    >
+      <div class="max-w-7xl mx-auto flex flex-col gap-4 sm:flex-row sm:justify-between sm:items-center">
+        <div class="text-3xl font-bold tracking-tight text-center sm:text-left bg-gradient-to-r from-[#ffcc00] to-[#ffaa00] bg-clip-text text-transparent">
+          AccessibleDesign
+        </div>
+        <nav aria-label="Main navigation">
+          <ul class="flex flex-col items-center gap-4 text-base font-medium sm:flex-row sm:gap-8">
+            <li>
+              <a 
+                href="#home"
+                class="hover:text-[#ffcc00] transition-colors focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-4 rounded px-2 py-1"
+              >
+                Home
+              </a>
+            </li>
+            <li>
+              <a
+                href="#about"
+                class="hover:text-[#ffcc00] transition-colors focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-4 rounded px-2 py-1"
+              >
+                About
+              </a>
+            </li>
+            <li>
+              <a
+                href="#services"
+                class="hover:text-[#ffcc00] transition-colors focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-4 rounded px-2 py-1"
+              >
+                Services
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="bg-[#ffcc00] text-black px-4 py-2 rounded-full font-semibold hover:bg-[#ffdd22] transition-all hover:scale-105 focus:outline focus:outline-2 focus:outline-white focus:outline-offset-4"
+              >
+                Contact
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section 
+        id="home"
+        class="relative bg-gradient-to-br from-[#004488] via-[#0055aa] to-[#0066cc] text-white py-24 lg:py-32 px-6 lg:px-12 overflow-hidden"
+        aria-labelledby="hero-heading"
+      >
+        <!-- Decorative background elements -->
+        <div class="absolute inset-0 opacity-10" aria-hidden="true">
+          <div class="absolute top-20 left-10 w-72 h-72 bg-white rounded-full blur-3xl"></div>
+          <div class="absolute bottom-20 right-10 w-96 h-96 bg-[#ffcc00] rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="relative max-w-5xl mx-auto text-center">
+          <h1 id="hero-heading" class="text-5xl lg:text-6xl xl:text-7xl font-bold mb-6 leading-tight">
+            Actualize Your Imagination<br/>
+            <span class="bg-gradient-to-r from-[#ffcc00] to-[#ffaa00] bg-clip-text text-transparent">Through Design</span>
+          </h1>
+          <p class="text-xl lg:text-2xl max-w-3xl mx-auto mb-8 text-gray-100">
+            Transform your ideas into beautiful, accessible digital experiences that work for everyone.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a
+              href="#contact"
+              class="inline-block bg-[#ffcc00] text-black text-lg font-bold py-4 px-10 rounded-full hover:bg-[#ffdd22] transition-all hover:scale-105 hover:shadow-2xl focus:outline focus:outline-4 focus:outline-white focus:outline-offset-4 no-underline"
+            >
+              Get Started
+            </a>
+            <a
+              href="#services"
+              class="inline-block border-2 border-white text-white text-lg font-bold py-4 px-10 rounded-full hover:bg-white hover:text-[#004488] transition-all hover:scale-105 focus:outline focus:outline-4 focus:outline-[#ffcc00] focus:outline-offset-4 no-underline"
+            >
+              View Services
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="py-20 lg:py-28 px-6 lg:px-12 bg-white">
+        <div class="max-w-5xl mx-auto">
+          <h2 class="text-4xl lg:text-5xl font-bold mb-8 text-center text-[#004488]">
+            About Us
+          </h2>
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                In the world of design, everyone should have a voice. The web is a universal canvas that must be usable by everyone, regardless of their abilities.
+              </p>
+              <p class="text-lg text-gray-700 leading-relaxed">
+                We believe accessibility isn't just a checkbox—it's the foundation of great design. Our mission is to create digital experiences that are not only beautiful but truly inclusive.
+              </p>
+            </div>
+            <div class="bg-gradient-to-br from-[#004488] to-[#0066cc] p-8 rounded-2xl text-white shadow-2xl">
+              <h3 class="text-2xl font-bold mb-4">Our Mission</h3>
+              <p class="text-lg leading-relaxed">
+                To make the digital world accessible to all, one thoughtful design at a time. We combine creativity with accessibility standards to deliver exceptional results.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section
+        id="services"
+        class="py-20 lg:py-28 px-6 lg:px-12 bg-gradient-to-br from-[#F7EEED] to-[#FFF5F3]"
+      >
+        <div class="max-w-6xl mx-auto">
+          <h2 class="text-4xl lg:text-5xl font-bold mb-12 text-center text-[#004488]">
+            Our Services
+          </h2>
+          <div class="grid gap-8 md:grid-cols-3">
+            <article
+              class="group bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-t-4 border-[#004488]"
+            >
+              <div class="w-16 h-16 bg-gradient-to-br from-[#004488] to-[#0066cc] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform" aria-hidden="true">
+                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
+                </svg>
+              </div>
+              <h3 class="font-bold text-2xl mb-3 text-gray-900">Web Audits</h3>
+              <p class="text-gray-600 leading-relaxed">
+                Comprehensive accessibility audits to ensure your site meets WCAG standards and works for everyone.
+              </p>
+            </article>
+
+            <article
+              class="group bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-t-4 border-[#ffcc00]"
+            >
+              <div class="w-16 h-16 bg-gradient-to-br from-[#ffcc00] to-[#ffaa00] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform" aria-hidden="true">
+                <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path>
+                </svg>
+              </div>
+              <h3 class="font-bold text-2xl mb-3 text-gray-900">UI/UX Design</h3>
+              <p class="text-gray-600 leading-relaxed">
+                Beautiful interfaces that everyone can navigate intuitively, combining aesthetics with accessibility.
+              </p>
+            </article>
+
+            <article
+              class="group bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-t-4 border-[#0066cc]"
+            >
+              <div class="w-16 h-16 bg-gradient-to-br from-[#0066cc] to-[#004488] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform" aria-hidden="true">
+                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                </svg>
+              </div>
+              <h3 class="font-bold text-2xl mb-3 text-gray-900">Consulting</h3>
+              <p class="text-gray-600 leading-relaxed">
+                Expert guidance on accessibility best practices to empower your team with inclusive design principles.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-20 lg:py-28 px-6 lg:px-12 bg-white">
+        <div class="max-w-2xl mx-auto">
+          <h2 class="text-4xl lg:text-5xl font-bold mb-4 text-center text-[#004488]">
+            Contact Us
+          </h2>
+          <p class="text-center text-gray-600 mb-10 text-lg">
+            Ready to make your digital presence accessible to everyone? Let's talk!
+          </p>
+          <form class="bg-gradient-to-br from-gray-50 to-white p-8 lg:p-10 rounded-2xl shadow-xl" aria-label="Contact form" method="post" action="#">
+            <div class="flex flex-col gap-6">
+              <div class="flex flex-col">
+                <label for="contact-name" class="text-sm font-semibold mb-2 text-gray-700">
+                  Name <span class="text-red-600" aria-label="required">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  id="contact-name" 
+                  name="name" 
+                  required 
+                  placeholder="Your full name" 
+                  class="p-4 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#004488] focus:ring-2 focus:ring-[#004488] focus:ring-opacity-50 transition-all"
+                  aria-required="true"
+                />
+              </div>
+
+              <div class="flex flex-col">
+                <label for="contact-email" class="text-sm font-semibold mb-2 text-gray-700">
+                  Email <span class="text-red-600" aria-label="required">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  required
+                  placeholder="you@example.com"
+                  aria-describedby="email-help"
+                  class="p-4 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#004488] focus:ring-2 focus:ring-[#004488] focus:ring-opacity-50 transition-all"
+                  aria-required="true"
+                />
+                <small id="email-help" class="text-gray-500 mt-1 text-xs">
+                  We'll never share your email with anyone else.
+                </small>
+              </div>
+
+              <div class="flex flex-col">
+                <label for="contact-message" class="text-sm font-semibold mb-2 text-gray-700">
+                  Message <span class="text-red-600" aria-label="required">*</span>
+                </label>
+                <textarea 
+                  id="contact-message" 
+                  name="message"
+                  rows="5" 
+                  required
+                  placeholder="Tell us about your project..."
+                  aria-describedby="message-help"
+                  class="p-4 border-2 border-gray-200 rounded-lg focus:outline-none focus:border-[#004488] focus:ring-2 focus:ring-[#004488] focus:ring-opacity-50 transition-all resize-vertical"
+                  aria-required="true"
+                ></textarea>
+                <small id="message-help" class="text-gray-500 mt-1 text-xs">
+                  Please provide at least 10 characters
+                </small>
+              </div>
+
+              <button 
+                type="submit" 
+                class="bg-gradient-to-r from-[#004488] to-[#0066cc] text-white font-bold text-lg py-4 px-8 rounded-lg hover:from-[#0066cc] hover:to-[#004488] transition-all hover:shadow-lg hover:scale-105 focus:outline focus:outline-4 focus:outline-[#ffcc00] focus:outline-offset-2 mt-2"
+              >
+                Send Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-gradient-to-r from-[#1a1a1a] to-[#2a2a2a] text-white py-10 px-6" role="contentinfo">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-3 gap-8 mb-8">
+          <div>
+            <h3 class="text-xl font-bold mb-4 text-[#ffcc00]">
+              AccessibleDesign
+            </h3>
+            <p class="text-gray-300 text-sm">
+              Creating inclusive digital experiences for everyone.
+            </p>
+          </div>
+          <div>
+            <h4 class="font-semibold mb-3">Quick Links</h4>
+            <ul class="space-y-2 text-sm text-gray-300">
+              <li><a href="#home" class="hover:text-[#ffcc00] focus:text-[#ffcc00] focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-2 rounded transition-colors">Home</a></li>
+              <li><a href="#about" class="hover:text-[#ffcc00] focus:text-[#ffcc00] focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-2 rounded transition-colors">About</a></li>
+              <li><a href="#services" class="hover:text-[#ffcc00] focus:text-[#ffcc00] focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-2 rounded transition-colors">Services</a></li>
+              <li><a href="#contact" class="hover:text-[#ffcc00] focus:text-[#ffcc00] focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-2 rounded transition-colors">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold mb-3">Connect</h4>
+            <p class="text-sm text-gray-300 mb-2">
+              <a href="mailto:info@accessibledesign.co" class="hover:text-[#ffcc00] focus:text-[#ffcc00] focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-2 rounded transition-colors">info@accessibledesign.co</a>
+            </p>
+            <p class="text-sm text-gray-300">
+              <a href="tel:+15551234567" class="hover:text-[#ffcc00] focus:text-[#ffcc00] focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-2 rounded transition-colors">(555) 123-4567</a>
+            </p>
+          </div>
+        </div>
+        <div class="border-t border-gray-700 pt-6 text-center">
+          <p class="text-sm text-gray-400">
+            &copy; 2025 Accessible Design Co. All rights reserved. | 
+            <a href="#" class="hover:text-[#ffcc00] focus:text-[#ffcc00] focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-2 rounded transition-colors">Privacy Policy</a> | 
+            <a href="#" class="hover:text-[#ffcc00] focus:text-[#ffcc00] focus:outline focus:outline-2 focus:outline-[#ffcc00] focus:outline-offset-2 rounded transition-colors">Terms of Service</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
